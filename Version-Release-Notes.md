@@ -1,5 +1,7 @@
-## Efficient & Secure Node Server -- Built with Express, Nodemailer, and Gmail
+* v2.0.0 (LTS)
 
-### Multi-Process Design, HTML FileType Priority, Middleware AJAX Parsing
+* v1.2.0
 
-### Integrated SMTP Mail Delivery For Contact Forms, Subscriptions, etc
+* v1.1.0
+
+* v1.0.0
