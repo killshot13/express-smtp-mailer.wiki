@@ -1,4 +1,4 @@
-## EXPRESS-SMTP-MAILER
+## PROJECT CHANGELOG
 
 >A production-ready Node backend with an Express SMTP mail server configurable for use with contact forms, subscriptions, etc.
 
