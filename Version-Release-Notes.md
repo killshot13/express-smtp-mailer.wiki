@@ -1,6 +1,6 @@
-## * v2.0.0 Release Notes (LTS)
+## v2.0.0 Release Notes (LTS)
 
-## * v1.2.0 Release Notes
+## v1.2.0 Release Notes
 
     Adjustments
 
@@ -10,7 +10,7 @@
 
     3. That is all for now :)
 
-## * v1.1.0 Release Notes
+## v1.1.0 Release Notes
     
     Improvements
 
@@ -28,7 +28,7 @@
 
     3. That is all for now :)
 
-## * v1.0.0 Release Notes
+## v1.0.0 Release Notes
 
     1. This marks the initial release of express-smtp-mailer.
 
